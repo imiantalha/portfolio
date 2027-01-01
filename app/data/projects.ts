@@ -55,7 +55,7 @@ export const mallshark: Project = {
     "Multi-warehouse inventory across the Middle East",
     "Customer- and origin-based pricing",
     "MySQL integration with an external MS SQL system",
-    "Database/query optimization that reduced one product-detail operation from ~2–3s to ~0.5s",
+    "Product API optimization that reduced response time from ~6s to ~1.5s through indexing and query optimization",
   ],
   architecture: {
     title: "Production-scale marketplace engineering",
