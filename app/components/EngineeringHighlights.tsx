@@ -1,5 +1,5 @@
 const highlights = [
-  { eyebrow: "Search Infrastructure", title: "Algolia → Meilisearch", detail: "Migrated production search from Algolia to self-hosted Meilisearch, improving speed and result accuracy and removing approximately $100/month in recurring costs" },
+  { eyebrow: "Search Infrastructure", title: "Algolia → Meilisearch", detail: "Migrated production search from Algolia to self-hosted Meilisearch, improving speed and result accuracy and removing approximately $100/month in recurring costs." },
   { eyebrow: "Data Architecture", title: "MySQL + SQL Server", detail: "Worked across multiple database systems, including query optimization, indexing, large data operations, and external database workflows." },
   { eyebrow: "Shipping Integrations", title: "FedEx · USPS · DHL · ShipStation", detail: "Integrated multiple shipping providers and handled carrier-specific rates, shipments, invoices, and operational workflows." },
   { eyebrow: "Performance", title: "~6s → ~1.5s", detail: "Optimized a product API operation from approximately 6 seconds to 1.5 seconds through database indexing and query optimization." },
