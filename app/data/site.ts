@@ -45,7 +45,7 @@ export const whyChooseMe = [
   { title: "API design built for change", description: "Maintained backward compatibility for mobile clients through versioned REST APIs, allowing older applications to continue working while newer API contracts evolved." },
   { title: "Integration and asynchronous engineering", description: "Worked with payments, shipping providers, Firebase/FCM, Algolia/Meilisearch, external MS SQL data, Zendesk webhooks, queues, scheduled jobs, and background processing." },
   { title: "Production ownership", description: "Work spans implementation, PHPUnit/API testing, Git workflows, Docker development, Nginx/Vercel deployment, debugging, monitoring, hot fixes, and ongoing maintenance." },
-  { title: "10+ production systems", description: "Developed and maintained multiple production systems under tight deadlines and high availability requirements." }
+  { title: "Multiple production systems", description: "Developed and maintained production systems across e-commerce, B2B, HR and enterprise workflows, working to tight deadlines and high availability requirements." }
 ];
 
 export const toolsIUse = [

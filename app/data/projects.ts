@@ -117,7 +117,7 @@ export const textileSouk: Project = {
   shortDescription:
     "API-first B2B backend with MS SQL pricing, warehouse transfers, and Zendesk support workflows.",
   role: "Backend Engineer",
-  technologies: ["PHP", "Laravel", "Next.js", "MySQL", "MS SQL Server", "REST APIs", "Firebase / FCM", "Zendesk"],
+  technologies: ["PHP", "Laravel", "MySQL", "MS SQL Server", "REST APIs", "Firebase / FCM", "Zendesk", "Next.js"],
   contributions: [
     "Built the backend and REST APIs from scratch for mobile clients",
     "Contributed several Next.js pages",
