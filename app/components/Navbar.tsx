@@ -118,15 +118,6 @@ export default function Navbar() {
 
           <ThemeToggle />
 
-          <a
-            href={personal.resume}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-md border border-border px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-primary hover:text-primary-foreground"
-            aria-label="Open Muhammad Talha resume PDF in a new tab"
-          >
-            Resume
-          </a>
         </div>
 
         <div className="flex items-center gap-2 md:hidden">
@@ -174,15 +165,6 @@ export default function Navbar() {
             );
           })}
 
-          <a
-            href={personal.resume}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={closeMenu}
-            className="mt-2 inline-flex w-fit rounded-md border border-border px-4 py-2 text-sm font-medium"
-          >
-            Resume
-          </a>
         </div>
       </div>
     </header>
