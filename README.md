@@ -16,7 +16,7 @@ My work is primarily focused on backend engineering with PHP/Laravel and REST AP
 
 ## Engineering Highlights
 
-- **Performance optimization:** Improved a production API operation from approximately 2–3 seconds to around 0.5 seconds through query optimization and database indexing.
+- **Performance optimization:** Reduced a production product API response time from approximately 6 seconds to 1.5 seconds through query optimization and database indexing.
 - **Backward-compatible APIs:** Supported older mobile clients while evolving API contracts and response structures.
 - **Production ownership:** Worked across implementation, testing, deployment, troubleshooting, maintenance, and hot-fix workflows.
 - **Full-stack delivery:** Built backend systems with Laravel and user-facing experiences with React and Next.js.
