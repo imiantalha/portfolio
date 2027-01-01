@@ -2,7 +2,7 @@ const highlights = [
   { eyebrow: "Search Infrastructure", title: "Algolia → Meilisearch", detail: "Evaluated search infrastructure and prepared a Meilisearch migration approach to improve control over search data and infrastructure costs." },
   { eyebrow: "Data Architecture", title: "MySQL + SQL Server", detail: "Worked across multiple database systems, including query optimization, indexing, large data operations, and external database workflows." },
   { eyebrow: "Shipping Integrations", title: "FedEx · USPS · DHL · ShipStation", detail: "Integrated multiple shipping providers and handled carrier-specific rates, shipments, invoices, and operational workflows." },
-  { eyebrow: "Performance", title: "~2–3s → ~0.5s", detail: "Investigated database and application bottlenecks and improved an API operation through indexing and query optimization." },
+  { eyebrow: "Performance", title: "~6s → ~1.5s", detail: "Optimized a product API operation from approximately 6 seconds to 1.5 seconds through database indexing and query optimization." },
   { eyebrow: "API Evolution", title: "v1 · v2 · v3", detail: "Used API versioning to preserve backward compatibility for older mobile clients while evolving newer API contracts." },
   { eyebrow: "Support & Webhooks", title: "Zendesk Integration", detail: "Integrated ticket lifecycle webhooks and automated synchronization of newly registered users with the support platform." },
 ];
