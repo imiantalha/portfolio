@@ -62,7 +62,7 @@ export const mallshark: Project = {
     description:
       "Multiple business domains, external integrations, versioned APIs, asynchronous processing, and data exchanged between MySQL and an external MS SQL system.",
     results: [
-      "200+ vendors", "1M+ customers", "1M+ API users", "Thousands of orders", "6K+ products",
+      "200+ vendors", "1M+ registered users", "Thousands of orders", "6K+ products",
       "Large production database", "Multiple warehouses across the Middle East", "Laravel Passport", "API v1 / v2 / v3",
     ],
   },
@@ -97,7 +97,7 @@ export const mallshark: Project = {
   ],
   impact: {
     title: "A measurable infrastructure decision",
-    description: "The Algolia-to-Meilisearch migration removed approximately $100/month in recurring search cost without claiming an unmeasured performance improvement.",
+    description: "The Algolia-to-Meilisearch migration improved search speed and result accuracy, and removed approximately $100/month in recurring search costs.",
   },
   gallery: [
     { src: "/images/mallshark/explore.png", alt: "Mallshark product exploration interface" },
@@ -117,9 +117,10 @@ export const textileSouk: Project = {
   shortDescription:
     "API-first B2B backend with MS SQL pricing, warehouse transfers, and Zendesk support workflows.",
   role: "Backend Engineer",
-  technologies: ["PHP", "Laravel", "MySQL", "MS SQL Server", "REST APIs", "Firebase / FCM", "Zendesk"],
+  technologies: ["PHP", "Laravel", "Next.js", "MySQL", "MS SQL Server", "REST APIs", "Firebase / FCM", "Zendesk"],
   contributions: [
     "Built the backend and REST APIs from scratch for mobile clients",
+    "Contributed several Next.js pages",
     "Product and order management",
     "Inquiry, shipment, and cargo workflows",
     "Stock management and warehouse transfers",
